@@ -1,0 +1,52 @@
+{
+  "source_manuscript": "JES_Manuscript_MDVU_LQSANG_TQTHANG_MCHU(4).docx",
+  "main_case": {
+    "bill_million_vnd_yr": {
+      "No battery": 8.72,
+      "Operational baseline": 3.36,
+      "Spectrum sweet spot": 3.39
+    },
+    "grid_co2_kg_yr": {
+      "No battery": 2534.64,
+      "Operational baseline": 1197.7,
+      "Spectrum sweet spot": 1195.09
+    },
+    "EFC_cycles_yr": {
+      "Operational baseline": 225.57,
+      "Spectrum sweet spot": 223.02
+    },
+    "rainflow_damage_rel_units_yr": {
+      "Operational baseline": 101.32,
+      "Spectrum sweet spot": 101.6
+    },
+    "high_soc_ge90_h_yr": {
+      "Operational baseline": 632.4,
+      "Spectrum sweet spot": 602.3
+    }
+  },
+  "representative_week": {
+    "start": "2026-01-12",
+    "end": "2026-01-18",
+    "score": 0.145,
+    "complete_week_rank": 1,
+    "throughput_only_rank": 4
+  },
+  "fft_table4": {
+    "target_band_total_no_battery_kw": 4.101,
+    "target_band_total_operational_baseline_kw": 3.894,
+    "target_band_total_spectrum_sweet_spot_kw": 3.166,
+    "target_band_total_attenuation_percent_sp_vs_op": 18.69,
+    "component_24h_attenuation_percent_sp_vs_op": 9.9,
+    "component_12h_attenuation_percent_sp_vs_op": 19.33,
+    "component_8h_attenuation_percent_sp_vs_op": 69.93
+  },
+  "rainflow_formula": {
+    "alpha": 2.0
+  },
+  "annualization": {
+    "retained_full_month_steps": 5832,
+    "time_step_h": 1,
+    "factor_yr_inv": "8760/(Tret*dt)"
+  },
+  "public_package_mode": "locked-manuscript reproduction: final figures and tables are locked to the submitted manuscript; processed data are provided for audit, while raw household exports are private."
+}

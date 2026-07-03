@@ -1,0 +1,45 @@
+{
+  "figures": [
+    {
+      "asset": "Figure1a_energy_flow_boundary.png",
+      "output": "Figure1a_energy_flow_boundary.png",
+      "width_px": 1429,
+      "height_px": 694,
+      "sha256": "742a18444964795b394cda158f3e3a92ce8432b003cdda6c86e88a836e5a3af7"
+    },
+    {
+      "asset": "Figure1b_location_context.png",
+      "output": "Figure1b_location_context.png",
+      "width_px": 1432,
+      "height_px": 955,
+      "sha256": "035e155891d5779f28c42d7b8f37ee8011fa6b26c8b5910d0a422c2a57915d9b"
+    },
+    {
+      "asset": "Figure1c_physical_configuration.png",
+      "output": "Figure1c_physical_configuration.png",
+      "width_px": 975,
+      "height_px": 691,
+      "sha256": "219c524aa9d874c9f10a7511dc819fd8cdea5e656dd579e404784a2433e0d482"
+    },
+    {
+      "asset": "Figure2_methodological_workflow.png",
+      "output": "Figure2_methodological_workflow.png",
+      "width_px": 1479,
+      "height_px": 606,
+      "sha256": "a76092b84ccbaef9b584003bc61fa7010f99fe3b731eab56ec393073588e2d26"
+    },
+    {
+      "asset": "Figure3_input_operating_context.png",
+      "output": "Figure3_input_operating_context.png",
+      "width_px": 1432,
+      "height_px": 955,
+      "sha256": "bdf3acfd353bf1af47e3a411cea2175ad94ad6a2cf654a2efd22480571d0dcd1"
+    }
+  ],
+  "tables": [
+    {
+      "table": "Table1_model_inputs_and_assumptions.csv",
+      "rows": 23
+    }
+  ]
+}

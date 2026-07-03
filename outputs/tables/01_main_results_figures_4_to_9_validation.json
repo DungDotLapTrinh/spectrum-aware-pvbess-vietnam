@@ -1,0 +1,60 @@
+{
+  "figures": [
+    {
+      "asset": "Figure4_annualized_main_case_metrics.png",
+      "output": "Figure4_annualized_main_case_metrics.png",
+      "width_px": 1430,
+      "height_px": 392,
+      "sha256": "90a8fb60096837c12c28bd0f255eb6b4c6b4675a29eeda9bdea5da289ffa35c8"
+    },
+    {
+      "asset": "Figure5_spectrum_sweep_tradeoff.png",
+      "output": "Figure5_spectrum_sweep_tradeoff.png",
+      "width_px": 1430,
+      "height_px": 554,
+      "sha256": "6d67e2611aef71cde971136b82d043b0fc7126de53c062edf19a947540e1ab65"
+    },
+    {
+      "asset": "Figure6_representative_week_screening.png",
+      "output": "Figure6_representative_week_screening.png",
+      "width_px": 1463,
+      "height_px": 803,
+      "sha256": "364bd7b800ccfe3378b0c3e581e6754a142d6007b095af2037de3deaf4a2bfdf"
+    },
+    {
+      "asset": "Figure7_representative_week_dispatch.png",
+      "output": "Figure7_representative_week_dispatch.png",
+      "width_px": 1430,
+      "height_px": 789,
+      "sha256": "8d03562b4be2886d71cf725384969ade6b2162beddafdd365672fea25fd1ebf9"
+    },
+    {
+      "asset": "Figure8_full_band_fft_net_grid_exchange.png",
+      "output": "Figure8_full_band_fft_net_grid_exchange.png",
+      "width_px": 2048,
+      "height_px": 853,
+      "sha256": "1fe5eab3b3db494afa32f2f83c4f87023483e6ab5fd171d5cd598c8b9fde9637"
+    },
+    {
+      "asset": "Figure9_target_band_fft_zoom.png",
+      "output": "Figure9_target_band_fft_zoom.png",
+      "width_px": 1492,
+      "height_px": 783,
+      "sha256": "9acf55ed3c67d23eb508ef823d40ea610ef868e264796dbeccd3461fd7cfeb0e"
+    }
+  ],
+  "tables": [
+    {
+      "table": "Table2_annualized_performance_and_degradation_summary.csv",
+      "rows": 11
+    },
+    {
+      "table": "Table3_representative_week_screening_diagnostics.csv",
+      "rows": 9
+    },
+    {
+      "table": "Table4_fft_peak_and_target_band_amplitudes.csv",
+      "rows": 14
+    }
+  ]
+}

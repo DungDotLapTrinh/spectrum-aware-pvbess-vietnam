@@ -1,0 +1,15 @@
+Component,Period (h),No battery amplitude (kW),Operational baseline amplitude (kW),Spectrum sweet spot amplitude (kW),"Attenuation, SP vs OP (%)"
+Dominant peak 1,24.00,0.761,0.439,0.395,9.90
+Dominant peak 2,12.00,0.502,0.281,0.227,19.33
+Dominant peak 3,23.90,0.151,0.076,0.072,5.04
+Dominant peak 4,12.02,0.139,0.027,0.022,19.29
+Dominant peak 5,8.00,0.110,0.133,0.040,69.93
+Dominant peak 6,24.10,0.104,0.049,0.024,50.32
+24 h component,24.00,0.761,0.439,0.395,9.90
+12 h component,12.00,0.502,0.281,0.227,19.33
+8 h component,8.00,0.110,0.133,0.040,69.93
+24 h target band,24.00,2.087,1.754,1.521,13.26
+12 h target band,12.00,1.224,1.309,0.977,25.38
+8 h target band,8.00,0.791,0.831,0.668,19.62
+"Target-band total (24 h, 12 h, and 8 h)","24 h, 12 h, 8 h",4.101,3.894,3.166,18.69
+"Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot.","Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot.","Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot.","Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot.","Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot.","Note: Target-band totals use local reporting windows around the predefined 24 h, 12 h, and 8 h components. OP = operational baseline; SP = spectrum sweet spot."

@@ -1,0 +1,2 @@
+battery_energy_kwh,P_CH_MAX,P_DIS_MAX,soc_min,soc_max,eta_ch,eta_dis,co2_kg_per_kwh,pv_installed_kw,export_price_vnd_per_kwh,export_cap_share_of_pv,near_optimal_bill_tolerance,rainflow_damage_exponent
+15.61,5.0,5.0,0.2,0.95,0.95,0.95,0.5584,5.715416666666667,1096.5,0.2,0.01,2.0

@@ -1,0 +1,10 @@
+Diagnostic,Unit,Value,Selection basis,Interpretation
+Selected week,date,12 Jan-18 Jan 2026,Complete retained weeks,Window used for Figure 7 dispatch inspection
+Selection method,—,multi-metric median distance,34 complete weeks,Avoids visual selection
+Representative score,—,0.145,Lower value indicates closer-to-central operation,Rank 1 among screened weeks
+Throughput-only rank,rank,4,Weekly battery throughput,Near-central battery use
+Mean weekly load,kWh,123.37,Average of OP and SP,Central demand level
+Mean weekly PV,kWh,94.98,Average of OP and SP,Central generation level
+Mean battery throughput,kWh,138.86,Average of OP and SP,Close to median battery throughput of 136.30 kWh
+Mean grid import,kWh,31.67,Average of OP and SP,Representative grid-exchange intensity
+Mean grid export,kWh,0.18,Average of OP and SP,Low-export operating condition

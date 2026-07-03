@@ -1,0 +1,30 @@
+{
+  "no_battery_reference": [
+    "P_imp_0(t)=max(R_t,0)",
+    "P_exp_0(t)=min(max(-R_t,0),P_exp,max)",
+    "P_curt_0(t)=max(max(-R_t,0)-P_exp,max,0)"
+  ],
+  "operational_lp": [
+    "PV_t+P_dis_t+P_imp_t = L_t+P_ch_t+P_exp_t+P_curt_t",
+    "E_t = E_{t-1}+eta_ch P_ch_t dt - P_dis_t dt/eta_dis",
+    "min sum_t [pi_t P_imp_t dt - pi_sell P_exp_t dt + lambda_wear(P_ch_t+P_dis_t)dt + lambda_CO2 gamma_CO2 P_imp_t dt]"
+  ],
+  "annualization": [
+    "A = 8760/(T_ret Delta t)"
+  ],
+  "net_grid_and_fft": [
+    "g_t=P_imp_t-P_exp_t",
+    "G_k=sum_n (g_n-mean(g)) exp(-2 pi i k n/N)",
+    "A_k=2|G_k|/N",
+    "p in {24,12,8} h"
+  ],
+  "spectral_attenuation": [
+    "Attenuation=(S_OP-S_SP)/S_OP"
+  ],
+  "rainflow_damage": [
+    "D=sum_c n_c d_c^alpha, alpha=2.0"
+  ],
+  "high_soc_exposure": [
+    "H_q=A sum_t 1(SOC_t >= q), q in {0.80,0.90}"
+  ]
+}

@@ -1,0 +1,13 @@
+name: jes-pvbess-locked
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - pillow
+  - python-docx
+  - nbformat
+  - nbclient
+  - ipykernel

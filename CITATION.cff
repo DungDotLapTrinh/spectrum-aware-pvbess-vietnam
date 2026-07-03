@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Spectrum-aware PV-BESS dispatch: public locked reproduction package"
+message: "If you use this repository, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: Vu
+    given-names: Manh-Dung
+  - family-names: Hu
+    given-names: Ming-Che
+repository-code: "https://github.com/"
+license: MIT
+version: "v17"
+date-released: "2026-07-03"

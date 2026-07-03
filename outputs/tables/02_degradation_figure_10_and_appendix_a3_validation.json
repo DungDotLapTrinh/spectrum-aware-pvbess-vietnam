@@ -1,0 +1,24 @@
+{
+  "figures": [
+    {
+      "asset": "Figure10_degradation_diagnostics.png",
+      "output": "Figure10_degradation_diagnostics.png",
+      "width_px": 1686,
+      "height_px": 1097,
+      "sha256": "a96a42b8e5968e531aa1bfb69cd48ddbe89e5927fcd12a44f9ade8f615071a8a"
+    },
+    {
+      "asset": "Appendix_Figure_A3_rainflow_DOD_distribution.png",
+      "output": "Appendix_Figure_A3_rainflow_DOD_distribution.png",
+      "width_px": 2048,
+      "height_px": 771,
+      "sha256": "e1a357878a23513bd6d44818551e225d28c18f635607ce8681e63af8b428a08f"
+    }
+  ],
+  "tables": [
+    {
+      "table": "Table5_degradation_diagnostics.csv",
+      "rows": 9
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+target_freq,battery_energy_kwh_nameplate,soc_min_observed,soc_max_observed,battery_charge_kw_p99,battery_discharge_kw_p99,battery_voltage_v_min,battery_voltage_v_max,battery_temp_c_min,battery_temp_c_max
+15min,15.61,0.0,1.0,3.438673333333341,2.8534733333333366,35.86666666666667,55.0,14.5,40.2

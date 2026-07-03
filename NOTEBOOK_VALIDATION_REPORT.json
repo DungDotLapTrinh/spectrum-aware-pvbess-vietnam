@@ -1,0 +1,218 @@
+{
+  "package_version": "v17",
+  "notebook_execution": [
+    {
+      "notebook": "00_context_workflow_and_input_figures_1_to_3_locked.ipynb",
+      "status": "passed"
+    },
+    {
+      "notebook": "01_main_results_figures_4_to_9_locked.ipynb",
+      "status": "passed"
+    },
+    {
+      "notebook": "02_degradation_figure_10_appendix_A3_locked.ipynb",
+      "status": "passed"
+    },
+    {
+      "notebook": "03_robustness_figures_11_to_14_locked.ipynb",
+      "status": "passed"
+    },
+    {
+      "notebook": "04_appendix_figures_A1_A2_locked.ipynb",
+      "status": "passed"
+    }
+  ],
+  "figure_hash_checks_summary": {
+    "n_figures": 19,
+    "all_passed": true
+  },
+  "figure_hash_checks": [
+    {
+      "figure_asset": "Figure1a_energy_flow_boundary.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1429,
+      "height_px": 694
+    },
+    {
+      "figure_asset": "Figure1b_location_context.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1432,
+      "height_px": 955
+    },
+    {
+      "figure_asset": "Figure1c_physical_configuration.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 975,
+      "height_px": 691
+    },
+    {
+      "figure_asset": "Figure2_methodological_workflow.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1479,
+      "height_px": 606
+    },
+    {
+      "figure_asset": "Figure3_input_operating_context.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1432,
+      "height_px": 955
+    },
+    {
+      "figure_asset": "Figure4_annualized_main_case_metrics.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1430,
+      "height_px": 392
+    },
+    {
+      "figure_asset": "Figure5_spectrum_sweep_tradeoff.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1430,
+      "height_px": 554
+    },
+    {
+      "figure_asset": "Figure6_representative_week_screening.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1463,
+      "height_px": 803
+    },
+    {
+      "figure_asset": "Figure7_representative_week_dispatch.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1430,
+      "height_px": 789
+    },
+    {
+      "figure_asset": "Figure8_full_band_fft_net_grid_exchange.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 2048,
+      "height_px": 853
+    },
+    {
+      "figure_asset": "Figure9_target_band_fft_zoom.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1492,
+      "height_px": 783
+    },
+    {
+      "figure_asset": "Figure10_degradation_diagnostics.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1686,
+      "height_px": 1097
+    },
+    {
+      "figure_asset": "Figure11_battery_capacity_sensitivity.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1674,
+      "height_px": 547
+    },
+    {
+      "figure_asset": "Figure12_export_purchase_price_sensitivity.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1668,
+      "height_px": 996
+    },
+    {
+      "figure_asset": "Figure13_tariff_export_assumptions_sensitivity.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1636,
+      "height_px": 1206
+    },
+    {
+      "figure_asset": "Figure14_spectral_target_selection_robustness.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 1429,
+      "height_px": 545
+    },
+    {
+      "figure_asset": "Appendix_Figure_A1_monthly_electricity_bill.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 2042,
+      "height_px": 767
+    },
+    {
+      "figure_asset": "Appendix_Figure_A2_monthly_grid_exchange.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 2048,
+      "height_px": 742
+    },
+    {
+      "figure_asset": "Appendix_Figure_A3_rainflow_DOD_distribution.png",
+      "output_exists": true,
+      "sha256_matches_locked_asset": true,
+      "width_px": 2048,
+      "height_px": 771
+    }
+  ],
+  "locked_table_anchor_checks": [
+    {
+      "metric": "Table4 target-band total No battery",
+      "value": 4.101,
+      "expected": 4.101,
+      "passed": true
+    },
+    {
+      "metric": "Table4 target-band total OP",
+      "value": 3.894,
+      "expected": 3.894,
+      "passed": true
+    },
+    {
+      "metric": "Table4 target-band total SP",
+      "value": 3.166,
+      "expected": 3.166,
+      "passed": true
+    },
+    {
+      "metric": "Table4 target-band attenuation",
+      "value": 18.69,
+      "expected": 18.69,
+      "passed": true
+    },
+    {
+      "metric": "Table5 rainflow damage OP",
+      "value": 101.32,
+      "expected": 101.32,
+      "passed": true
+    },
+    {
+      "metric": "Table5 rainflow damage SP",
+      "value": 101.6,
+      "expected": 101.6,
+      "passed": true
+    },
+    {
+      "metric": "Table5 high SOC >=90 OP",
+      "value": 632.4,
+      "expected": 632.4,
+      "passed": true
+    },
+    {
+      "metric": "Table5 high SOC >=90 SP",
+      "value": 602.3,
+      "expected": 602.3,
+      "passed": true
+    }
+  ],
+  "locked_table_anchor_checks_all_passed": true,
+  "equation_logic_audit_file": "data/locked/tables/equation_metric_audit.json",
+  "validation_script": "validation/validate_locked_package.py",
+  "final_status": "PASSED"
+}

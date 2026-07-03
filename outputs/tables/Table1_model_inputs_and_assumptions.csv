@@ -1,0 +1,24 @@
+Group,Parameter,Symbol,Value,Unit,Source or assumption
+Time series,Start time,,1 Aug 2025 00:00,local time,Hourly input series
+Time series,End time,,2 Apr 2026 08:00,local time,Hourly input series
+Time series,Number of time steps,,"5,865",steps,After preprocessing
+Time series,Time step,,1,h,Hourly resolution
+Load,Mean demand,,0.826,kW,Hourly load series
+Load,Maximum demand,,5.207,kW,Hourly load series
+PV,Mean PV output,,0.638,kW,Hourly PV series
+PV,Maximum observed PV output,,5.715,kW,Hourly PV series; used as installed-capacity proxy for export-cap setting
+Battery,Energy capacity,,15.61,kWh,Battery parameter set
+Battery,Maximum charge power,,5.00,kW,Operational limit
+Battery,Maximum discharge power,,5.00,kW,Operational limit
+Battery,Minimum state-of-charge,,0.20,fraction,Operational constraint
+Battery,Maximum state-of-charge,,0.95,fraction,Operational constraint
+Battery,Charge efficiency,,0.95,fraction,Battery parameter set
+Battery,Discharge efficiency,,0.95,fraction,Battery parameter set
+Tariff,Import tariff,,"1,600; 2,200; 3,200",VND kWh−1,Modeled TOU schedule; informed by Viet Nam’s 2025 retail electricity tariff context [5]
+Export,Export remuneration,,"1,096.5",VND kWh−1,NSMO 2025 average market electricity price for 2025 application; registered surplus-sale input and sensitivity-tested [17]
+Carbon,Grid carbon factor,,0.5584,kg CO2 kWh−1,IEA 2025 electricity emission factor for Viet Nam; constant operational accounting factor [37]
+Export,Export power cap,,20% of installed PV capacity,kW,Registered surplus-sale assumption
+Time series,Retained full-month steps,,"5,832",steps,Full-months retained for annualized reporting
+Time series,Annualization factor,,1.502,yr−1,8760/(Tret Δt)
+Objective,Battery throughput regularization coefficient,,0.20,VND kWh−1,This study; small soft regularization term used to discourage unnecessary cycling
+Objective,Grid carbon regularization coefficient,,0.10,VND kg−1 CO2,This study; small soft regularization term used to discourage avoidable grid imports

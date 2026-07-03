@@ -1,0 +1,12 @@
+Metric,Unit,No battery,Operational baseline,Spectrum sweet spot,"Change, SP vs OP"
+Electricity bill,million VND yr−1,8.72,3.36,3.39,0.75% increase
+Operational grid CO2,kg CO2 yr−1,"2,534.64","1,197.70","1,195.09",0.22% reduction
+Grid import,kWh yr−1,"4,539.11","2,144.88","2,140.20",0.22% reduction
+Grid export,kWh yr−1,"1,898.52",129.56,129.19,0.28% reduction
+PV curtailment,kWh yr−1,"1,003.95",0.00,0.00,no change
+Photovoltaic self-consumption,fraction,0.482,0.977,0.977,no material change
+Self-sufficiency,fraction,0.373,0.704,0.704,0.001 increase
+Battery throughput,kWh yr−1,0.00,"7,421.10","7,337.01",1.13% reduction
+Equivalent full cycles,cycles yr−1,—,225.57,223.02,1.13% reduction
+Rainflow damage,rel. units yr−1,—,101.32,101.60,0.28% increase
+High SOC exposure ≥90%,h yr−1,—,632.4,602.3,4.75% reduction

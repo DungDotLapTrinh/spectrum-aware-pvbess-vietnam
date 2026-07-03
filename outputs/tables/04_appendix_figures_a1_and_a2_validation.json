@@ -1,0 +1,19 @@
+{
+  "figures": [
+    {
+      "asset": "Appendix_Figure_A1_monthly_electricity_bill.png",
+      "output": "Appendix_Figure_A1_monthly_electricity_bill.png",
+      "width_px": 2042,
+      "height_px": 767,
+      "sha256": "782d4a141a099f97e37c3a5beff128c177bd7f4f15fb3c6c52f67bb057ed9372"
+    },
+    {
+      "asset": "Appendix_Figure_A2_monthly_grid_exchange.png",
+      "output": "Appendix_Figure_A2_monthly_grid_exchange.png",
+      "width_px": 2048,
+      "height_px": 742,
+      "sha256": "57506d76ddda7cd06dec61c0a4eb5373a6246910c16b65c7e940a45ae7d079e9"
+    }
+  ],
+  "tables": []
+}

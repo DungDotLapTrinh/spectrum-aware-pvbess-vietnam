@@ -1,0 +1,34 @@
+{
+  "package_name": "JES_PVBESS_GitHub_public_locked_package_v17",
+  "mode": "manuscript-locked public reproduction",
+  "figures_reproduced": [
+    "Figure1a",
+    "Figure1b",
+    "Figure1c",
+    "Figure2",
+    "Figure3",
+    "Figure4",
+    "Figure5",
+    "Figure6",
+    "Figure7",
+    "Figure8",
+    "Figure9",
+    "Figure10",
+    "Figure11",
+    "Figure12",
+    "Figure13",
+    "Figure14",
+    "Appendix_A1",
+    "Appendix_A2",
+    "Appendix_A3"
+  ],
+  "notebooks": [
+    "00_context_workflow_and_input_figures_1_to_3_locked.ipynb",
+    "01_main_results_figures_4_to_9_locked.ipynb",
+    "02_degradation_figure_10_appendix_A3_locked.ipynb",
+    "03_robustness_figures_11_to_14_locked.ipynb",
+    "04_appendix_figures_A1_A2_locked.ipynb"
+  ],
+  "data_policy": "raw household monitoring exports are not public; processed 15-min audit data and locked manuscript tables/assets are included",
+  "validation_targets": "data/locked/tables/locked_manuscript_expected_values.json"
+}
